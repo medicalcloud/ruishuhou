@@ -1,6 +1,6 @@
 # 類聚方（明和元年初版）原文・現代語訳
 
-吉益東洞『類聚方』の原文を、方ごとの小さな単位に分け、句読点・日本語訳と解説を付けて、人にも機械にも読みやすい形にしたもの。英訳はない。
+吉益東洞『類聚方』の原文を、方ごとの小さな単位に分け、句読点・日本語訳と解説を付けて、人にも機械にも読みやすい形にしたもの。英訳もある。
 
 『類聚方』は、『傷寒論』『金匱要略』の方と証を、方ごとに集めて並べ（類聚し）、東洞の考え（「為則按」）を加えた書である。宝暦12年（1762）の自序、明和元年（1764）刊。
 
@@ -15,10 +15,11 @@
   index.md    単位の一覧
   NNN.md      原文（句読点つき）＋校訂・校異・備考・書き起こしの注記・出典
   NNN.ja.md   日本語訳と解説
+  NNN.en.md   英訳：同じ内容の英語版
 ```
 
 - 単位の番号は、初版の順に方に振ったもの。本文の201方は、目録の方名・数と一致する（方名の違いは「目録と本文」を参照）。
-- 目録・巻頭・刊記は原文のみで、訳はない（`no_ja: true`）。
+- 目録・巻頭・刊記は原文のみで、訳（日本語訳・英訳）はない（`no_ja: true`）。
 
 ### ファイルの頭の情報（YAML）
 
@@ -32,7 +33,7 @@
 | punctuated | 句読点を付けたかどうか |
 | no_ja | 訳がない単位 |
 
-訳のファイル（`.ja.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付けている。
 
 ### 原文の記号
 
@@ -104,4 +105,4 @@
 
 ## English summary
 
-Structured edition of the *Ruijuho* (*Leiju fang*, "Classified Formulas") by Yoshimasu Todo (1764), transcribed from the first edition held by Kobe University Library, with punctuation, Japanese translations and notes. The formulas and indications of the *Shanghan lun* and *Jingui yaolue* are arranged formula by formula; Todo's brackets marking passages he regarded as later additions are preserved. Variants against the Zhongyi jicheng text were checked against the original images. No English translation. Classical text: public domain. New material: CC BY-SA 4.0. Translations are LLM-generated, unverified, and not medical advice.
+Structured edition of the *Ruijuho* (*Leiju fang*, "Classified Formulas") by Yoshimasu Todo (1764), transcribed from the first edition held by Kobe University Library, with punctuation, Japanese and English translations and notes. The formulas and indications of the *Shanghan lun* and *Jingui yaolue* are arranged formula by formula; Todo's brackets marking passages he regarded as later additions are preserved. Variants against the Zhongyi jicheng text were checked against the original images. Classical text: public domain. New material: CC BY-SA 4.0. Translations are LLM-generated, unverified, and not medical advice.
